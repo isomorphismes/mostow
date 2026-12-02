@@ -47,7 +47,8 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
-      - uses: ./.github/actions/grease
+      - name: Build pinned D Grease for host qualification
+        uses: isomorphisms/ai-ci/grease-fixtures@e7f0f0ce2e7c5503448b4c27dd54bc0325cb55ce
         id: grease
       - uses: isomorphisms/ai-ci/ick-host@4ea071a96239f3a29ca6d98454feb59947d87cfe
         id: ick
@@ -122,6 +123,7 @@ jobs:
         with:
           name: mostow-host-render-evidence
           path: |
+            ${{ steps.grease.outputs.receipt }}
             build/host/*.ppm
             build/host/encounters/sheet-*.png
             build/host/encounters/strings-*.png
