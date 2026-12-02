@@ -74,7 +74,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: isomorphisms/ai-ci
-          ref: 52dd255f27f8f6d10658e83e4caf3dc0606be4fb
+          ref: 3bde8a5e4015bcfc0379bb0c966ba50313ceb4db
           path: .independent-mathematics
           persist-credentials: false
       - name: Execute mathematics, real GLES and independent acceptance through FP and Kitchen/Ike
