@@ -151,8 +151,15 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
-      - uses: ./.github/actions/grease
+      - name: Build pinned D Grease for paired APK qualification
+        uses: isomorphisms/ai-ci/grease-fixtures@e7f0f0ce2e7c5503448b4c27dd54bc0325cb55ce
         id: grease
+      - name: Record the runtime used by the paired producer
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: mostow-paired-grease-build-evidence
+          path: ${{ steps.grease.outputs.receipt }}
+          if-no-files-found: error
       - uses: isomorphisms/ai-ci/ick-host@4ea071a96239f3a29ca6d98454feb59947d87cfe
         id: ick
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
