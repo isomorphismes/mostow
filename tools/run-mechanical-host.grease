@@ -8,7 +8,7 @@ var compiler = ENV.MOSTOW_HOST_COMPILER
 var grease = ENV.MOSTOW_GREASE
 test $(git -C "$kitchen" rev-parse HEAD) = 4274385e040eb712086ebd54826c3d41b42a8a6c
 test $(git -C "$ike_source" rev-parse HEAD) = 93f9eb0aee9094757414df8a7929c89b6a294b0c
-test $(git -C "$acceptance" rev-parse HEAD) = 3bde8a5e4015bcfc0379bb0c966ba50313ceb4db
+test $(git -C "$acceptance" rev-parse HEAD) = 66def958dfb0ce22003ad5b45572f6c6d839315e
 git -C "$root" diff --quiet HEAD -- icky native android tools fixtures ci examples
 git -C "$kitchen" diff --quiet HEAD -- tasks/mostow-mechanical
 git -C "$ike_source" diff --quiet HEAD -- ike.c
