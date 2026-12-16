@@ -1,6 +1,6 @@
 # Mostow instructions
 
-Apply the shared [ai-ci instructions](https://github.com/isomorphisms/ai-ci/blob/main/AGENTS.md).
+Apply the shared [ai-ci instructions](https://github.com/isomorphisms/ai-ci/blob/ai-ci/AGENTS.md).
 Read the canonical [Idriç style guide](https://github.com/dilapidated-shed/Idric/blob/Idri%C3%A7/STYLE.md)
 and intent examples before Idriç source changes.
 
